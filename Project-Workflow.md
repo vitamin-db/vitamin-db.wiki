@@ -16,6 +16,10 @@ Note that this workflow does not use forks -- you'll be making pull requests fro
 
 ### 1. One issue = one branch.
 
+Before pulling a new branch, make sure your local master is up to date:
+
+(on master): `git pull`
+
 When you take on an issue, create a branch specifically and only associated with that issue. Use the issue number in the branch name to automatically associate the two using Waffle:
 
 `git checkout -b "feat/branch-name-#1"`
