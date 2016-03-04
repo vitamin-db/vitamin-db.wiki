@@ -8,6 +8,12 @@ The tool allows you to automatically interact with it via regular GitHub work. P
 
 The short reference version (_for reference after reading the above article_):
 
+### 0. (If setting up for the first time) Clone the repo locally:
+
+https://github.com/vitamin-db/vitamin-db.git
+
+Note that this workflow does not use forks -- you'll be making pull requests from your working branch of your cloned repo to the master branch of the remote repo.
+
 ### 1. One issue = one branch.
 
 When you take on an issue, create a branch specifically and only associated with that issue. Use the issue number in the branch name to automatically associate the two using Waffle:
