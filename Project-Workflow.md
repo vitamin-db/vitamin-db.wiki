@@ -14,7 +14,7 @@ https://github.com/vitamin-db/vitamin-db.git
 
 Note that this workflow does not use forks -- you'll be making pull requests from your working branch of your cloned repo to the master branch of the remote repo.
 
-### 1. One issue = one branch.
+### 1. (New work is starting) One issue = one branch.
 
 Before pulling a new branch, make sure your local master is up to date:
 
@@ -32,7 +32,7 @@ When you take on an issue, create a branch specifically and only associated with
 
 When this is done, Waffle automatically moves the issue to "in progress".
 
-### 2. Rebase and push the branch to the remote.
+### 2. (Work is complete) Rebase and push the branch to the remote.
 
 #### Rebase
 
@@ -40,7 +40,7 @@ When this is done, Waffle automatically moves the issue to "in progress".
 
 From your branch: `git pull --rebase origin master`
 
-#### Push branch (work is finished) to master
+#### Push branch (work is finished) to remote
 
 `git push origin feat/branch-name-#1`
 
@@ -78,7 +78,7 @@ At the beginning of each work session (called "hacking" on the MKS30 calendar) w
 All project conversations and decisions should be documented:
 
 1. Slack: For general project communication.
-2. [GitHub Issues](https://github.com/travel-consensus/cinemaplate/issues): Notes and comments directly related to your work on an issue -- implementation, blockers faced, etc. Err on overcommunicating here.
-3. [Waffle.io](https://waffle.io/travel-consensus/cinemaplate): For a general overview of the state of the project. As stated above, you should not generally have to specifically change anything on Waffle, in order for it to update appropriately.
+2. [GitHub Issues](https://github.com/vitamin-db/vitamin-db/issues): Notes and comments directly related to your work on an issue -- implementation, blockers faced, etc. Err on overcommunicating here.
+3. [Waffle.io](https://waffle.io/vitamin-db/vitamin-db): For a general overview of the state of the project. As stated above, you should not generally have to specifically change anything on Waffle, in order for it to update appropriately.
 
 During each standup, I will document anything related to these issues that isn't yet documented.
