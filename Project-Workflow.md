@@ -2,7 +2,7 @@
 
 ## Workflow management: Waffle.io
 
-We'll be using Waffle.io to manage our project. [Access the waffle.io board](https://waffle.io/travel-consensus/cinemaplate/join).
+We'll be using Waffle.io to manage our project. [Access the waffle.io board](https://waffle.io/vitamin-db/vitamin-db/join).
 
 The tool allows you to automatically interact with it via regular GitHub work. Please fully read and reference this [documented Waffle.io workflow](https://github.com/waffleio/waffle.io/wiki/Recommended-Workflow-Using-Pull-Requests-&-Automatic-Work-Tracking).
 
@@ -24,25 +24,31 @@ When you take on an issue, create a branch specifically and only associated with
 
 `git checkout -b "feat/branch-name-#1"`
 
-(where #1 = the associated GitHub issue).
+(where #1 = an example of the GitHub Issue associated with the branch you are pulling).
 
-### 2. Rebase and push the branch to the remote.
-
-#### Rebase
-
-Make sure all of your work on the branch is added and committed.
-
-From your branch: `git pull --rebase origin master`
-
-#### Push branch to master
+#### Push branch (just created) to master
 
 `git push origin feat/branch-name-#1`
 
 When this is done, Waffle automatically moves the issue to "in progress".
 
+### 2. Rebase and push the branch to the remote.
+
+#### Rebase
+
+*Make sure all of your work on the branch is added and committed.*
+
+From your branch: `git pull --rebase origin master`
+
+#### Push branch (work is finished) to master
+
+`git push origin feat/branch-name-#1`
+
 ### 3. Issue a pull request
 
-**Note**: It looks like when you create a pull request it defaults to making the pull request to the original nodedoubt/cinemaplate repo we forked from. Please ensure that the pull request is actually being made to **travel-consensus/cinemaplate master**.
+You'll be making the pull request on GitHub between the working branch you just pushed up to the remote, and the remote master.
+
+#### Title the pull request:
 
 When you issue a pull request, name the pull request:
 
