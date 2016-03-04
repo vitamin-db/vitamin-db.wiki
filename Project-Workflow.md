@@ -26,7 +26,15 @@ When you take on an issue, create a branch specifically and only associated with
 
 (where #1 = the associated GitHub issue).
 
-### 2. Push the branch to the remote.
+### 2. Rebase and push the branch to the remote.
+
+#### Rebase
+
+Make sure all of your work on the branch is added and committed.
+
+From your branch: `git pull --rebase origin master`
+
+#### Push branch to master
 
 `git push origin feat/branch-name-#1`
 
